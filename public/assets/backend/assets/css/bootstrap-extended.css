@@ -1,0 +1,9 @@
+/* Bootstrap extension stub. Replace with the Skodash theme file when available. */
+:root {
+    --primary: #0d6efd;
+}
+
+body {
+    background: #f5f7fb;
+    font-family: 'Roboto', sans-serif;
+}
