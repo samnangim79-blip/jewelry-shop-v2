@@ -22,7 +22,11 @@ class CompanyScope implements Scope
             return;
         }
         if ($user->company_id) {
-            $builder->where($model->getTable() . '.company_id', $user->company_id);
+            $table = $model->getTable();
+            $builder->where(function (Builder $w) use ($table, $user) {
+                $w->where($table . '.company_id', $user->company_id)
+                  ->orWhereNull($table . '.company_id');
+            });
         }
     }
 }

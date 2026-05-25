@@ -154,9 +154,8 @@ abstract class CrudComponent extends Component
         ];
     }
 
-    public function destroy(array $params = []): void
+    public function destroy(int $id = 0): void
     {
-        $id = (int)($params['id'] ?? 0);
         if (! $id) {
             return;
         }

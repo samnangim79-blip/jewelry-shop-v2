@@ -14,11 +14,11 @@ class LocaleController extends Controller
             'locale' => ['required','string', 'in:' . implode(',', SetLocale::SUPPORTED)],
         ]);
 
-        $locale = $request->string('locale');
+        $locale = (string) $request->input('locale');
         app()->setLocale($locale);
         session(['locale' => $locale]);
 
-        return response()->json(['ok' => true, 'locale' => $locale->toString()])
-            ->cookie(SetLocale::COOKIE, $locale->toString(), 60 * 24 * 365);
+        return response()->json(['ok' => true, 'locale' => $locale])
+            ->cookie(SetLocale::COOKIE, $locale, 60 * 24 * 365);
     }
 }
