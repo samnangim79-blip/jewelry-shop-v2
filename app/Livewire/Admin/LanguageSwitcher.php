@@ -30,9 +30,9 @@ class LanguageSwitcher extends Component
         // 2. Persist via cookie so middleware picks it up on next request
         cookie()->queue(SetLocale::COOKIE, $locale, 60 * 24 * 365);
 
-        // 3. Broadcast — all Livewire components on the page rerender, and JS updates <html lang>
+        // 3. Notify JS — handler swaps the page in place via Livewire.navigate so all
+        //    Blade-rendered translations (sidebar, header, dashboard, etc.) update.
         $this->dispatch('locale-changed', locale: $locale);
-        $this->dispatch('$refresh')->to('*');
     }
 
     public function render()

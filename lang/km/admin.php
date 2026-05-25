@@ -106,6 +106,18 @@ return [
     'amount' => 'ចំនួនទឹកប្រាក់',
     'date' => 'កាលបរិច្ឆេទ',
     'currency' => 'រូបិយប័ណ្ណ',
+    'per_page' => 'ក្នុងមួយទំព័រ',
+    'role' => 'តួនាទី',
+
+    // User types
+    'user_type_super_admin' => 'អ្នកគ្រប់គ្រងជាន់ខ្ពស់',
+    'user_type_admin' => 'អ្នកគ្រប់គ្រង',
+    'user_type_manager' => 'អ្នកគ្រប់គ្រងផ្នែក',
+    'user_type_cashier' => 'អ្នកគិតលុយ',
+    'user_type_stock' => 'អ្នកគ្រប់គ្រងស្តុក',
+    'user_type_accountant' => 'គណនេយ្យករ',
+    'user_type_goldsmith' => 'ជាងមាស',
+    'user_type_auditor' => 'អ្នកត្រួតពិនិត្យ',
 
     // Auth
     'sign_in' => 'ចូលគណនី',
