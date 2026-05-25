@@ -100,12 +100,19 @@
             });
         });
 
-        // Language switch — Livewire reloads components on its own; this just adjusts <html>
+        // Language switch — soft-navigate the current URL via Livewire so the
+        // sidebar, header and other Blade-rendered partials pick up the new locale
+        // without a hard browser refresh.
         Livewire.on('locale-changed', function (payload) {
             var data = Array.isArray(payload) ? payload[0] : payload;
             if (!data || !data.locale) return;
             document.documentElement.lang = data.locale;
             document.documentElement.setAttribute('data-locale', data.locale);
+            if (typeof Livewire.navigate === 'function') {
+                Livewire.navigate(window.location.href);
+            } else {
+                window.location.reload();
+            }
         });
     });
 

@@ -106,6 +106,18 @@ return [
     'amount' => 'Amount',
     'date' => 'Date',
     'currency' => 'Currency',
+    'per_page' => 'Per page',
+    'role' => 'Role',
+
+    // User types
+    'user_type_super_admin' => 'Super Admin',
+    'user_type_admin' => 'Admin',
+    'user_type_manager' => 'Manager',
+    'user_type_cashier' => 'Cashier',
+    'user_type_stock' => 'Stock',
+    'user_type_accountant' => 'Accountant',
+    'user_type_goldsmith' => 'Goldsmith',
+    'user_type_auditor' => 'Auditor',
 
     // Auth
     'sign_in' => 'Sign in',
